@@ -1,0 +1,4 @@
+Strategy,total_arrivals,total_drops,total_served,drop_rate_percent,avg_latency_ms,avg_occupancy,proactive_drops
+Baseline,16978.0,1689,15289,9.948168217693485,0.0,87.36571428571429,
+RNN,16978.0,1689,15289,9.948168217693485,0.0,87.36571428571429,0.0
+LSTM,11802.0,7,11795,0.05931198102016608,0.0,67.4,5176.0
